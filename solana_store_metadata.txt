@@ -1,0 +1,38 @@
+==================================================
+SOLANA dAPP STORE SUBMISSION METADATA
+==================================================
+
+App Name:
+Whale Watcher - Real-time Whale Monitor
+
+Short Description (80 chars max):
+Real-time Solana whale tracker. Detect smart money moves and alpha instantly.
+
+Full Description:
+Whale Watcher is the ultimate whale monitoring and alpha discovery tool for the Solana ecosystem, specifically designed for meme coin traders.
+
+Key Features:
+- Real-time Whale Radar: Visual scanner detecting large wallet movements and smart money.
+- AI Safety Analysis: Proprietary AI engine analyzes contracts for honeypots, mint authority, and liquidity risks.
+- Live Alerts: Instant notifications when whales buy, sell, or move funds.
+- Jupiter Integration: One-tap trading directly from alerts.
+
+Built with Solana Mobile Stack (SMS) for seamless wallet integration.
+
+Website:
+https://hunter.web3blog.space/
+
+Support Email:
+safewebdao@gmail.com
+
+Privacy Policy:
+https://hunter.web3blog.space/privacy
+
+==================================================
+KEYSTORE INFORMATION (KEEP SAFE!)
+==================================================
+File: android/app/release.keystore
+Password: WhaleWatcherPass2026!
+Alias: whalewatcher-key
+
+WARNING: Do not lose this keystore or password. You will not be able to update your app without it.

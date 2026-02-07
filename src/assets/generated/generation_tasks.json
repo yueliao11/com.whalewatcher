@@ -1,0 +1,32 @@
+[
+  {
+    "name": "app_logo",
+    "taskId": "task-unified-1770393265-5he8ovqd",
+    "status": "pending"
+  },
+  {
+    "name": "radar_background",
+    "taskId": "task-unified-1770393266-v1qwmekf",
+    "status": "pending"
+  },
+  {
+    "name": "alert_icon",
+    "taskId": "task-unified-1770393267-kpjmu70b",
+    "status": "pending"
+  },
+  {
+    "name": "whale_avatar",
+    "taskId": "task-unified-1770393268-oc2leoto",
+    "status": "pending"
+  },
+  {
+    "name": "splash_background",
+    "taskId": "task-unified-1770393269-gpwzhhrv",
+    "status": "pending"
+  },
+  {
+    "name": "card_background",
+    "taskId": "task-unified-1770393270-smnby2mp",
+    "status": "pending"
+  }
+]

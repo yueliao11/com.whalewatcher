@@ -1,0 +1,6 @@
+curl -L "https://files.evolink.ai/0042KUSW5Y833HQ9MH/raphael/2026/02/06/task-raphael-1770307292-NPAFhXqP.webp" -o "src/assets/generated/app_logo.png"
+curl -L "https://files.evolink.ai/0042KUSW5Y833HQ9MH/raphael/2026/02/06/task-raphael-1770307293-CCdHvHlt.webp" -o "src/assets/generated/radar_background.png"
+curl -L "https://files.evolink.ai/0042KUSW5Y833HQ9MH/raphael/2026/02/06/task-raphael-1770307294-EkfH9GjR.webp" -o "src/assets/generated/alert_icon.png"
+curl -L "https://files.evolink.ai/0042KUSW5Y833HQ9MH/raphael/2026/02/06/task-raphael-1770307294-nP3yePLV.webp" -o "src/assets/generated/whale_avatar.png"
+curl -L "https://files.evolink.ai/0042KUSW5Y833HQ9MH/raphael/2026/02/06/task-raphael-1770307296-JV2sara8.webp" -o "src/assets/generated/splash_background.png"
+curl -L "https://files.evolink.ai/0042KUSW5Y833HQ9MH/raphael/2026/02/06/task-raphael-1770307297-5NSCQSlZ.webp" -o "src/assets/generated/card_background.png"

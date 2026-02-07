@@ -1,0 +1,113 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.pnp
+.pnp.js
+
+# Build outputs
+build/
+dist/
+*.tsbuildinfo
+
+# React Native
+.expo/
+.expo-shared/
+
+# Android
+android/app/build/
+android/.gradle/
+android/local.properties
+android/*.iml
+android/.idea/
+android/captures/
+android/gradle/
+android/gradlew
+android/gradlew.bat
+android/*.hprof
+
+# iOS
+ios/Pods/
+ios/build/
+ios/*.xcworkspace
+ios/*.xcuserdata
+ios/*.DS_Store
+ios/*.mode1v3
+ios/*.mode2v3
+ios/*.perspectivev3
+ios/*.pbxuser
+
+# ⚠️ CRITICAL: Signing keys - NEVER commit these!
+android/app/debug.keystore
+android/app/release.keystore
+android/app/*.jks
+android/key.properties
+android/keystore.properties
+
+# Firebase & Google Services
+google-services.json
+GoogleService-Info.plist
+firebase-credentials.json
+serviceAccountKey.json
+
+# API Keys & Secrets
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+*.key
+*.secret
+secrets.json
+config.json
+
+# ⚠️ CRITICAL: Solana Mobile dApp Store - NEVER commit these!
+publishing/publisher-keypair.json
+publishing/config.yaml
+publishing/.asset-manifest.json
+publishing/*.keypair.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Python (for asset generation scripts)
+venv/
+__pycache__/
+*.pyc
+.Python
+
+# Metro bundler
+.metro-health-check*
+
+# Misc
+*.orig
+*.rej
+
+# Large binary files
+*.apk
+*.aab
+*.ipa
+
+# Screenshots (for local testing)
+android_screenshot*.png
+screenshot*.png
+
